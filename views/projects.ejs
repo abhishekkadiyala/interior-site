@@ -1,0 +1,28 @@
+<div class="max-w-7xl mx-auto px-4 py-12">
+  <h1 class="text-4xl font-light tracking-wide mb-12 text-center">
+    Our Projects
+  </h1>
+
+  <!-- GRID -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+    <% projects.forEach(project => { %>
+    <a href="/projects/<%= project.id %>" class="group block">
+      <!-- IMAGE -->
+      <div class="relative overflow-hidden rounded-lg shadow-md">
+        <img
+          src="<%= project.thumbnail %>"
+          alt="<%= project.title %>"
+          class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+        />
+      </div>
+
+      <!-- TITLE -->
+      <h2
+        class="mt-4 text-xl font-medium tracking-wide text-gray-800 group-hover:text-gray-600 transition"
+      >
+        <%= project.title %>
+      </h2>
+    </a>
+    <% }) %>
+  </div>
+</div>

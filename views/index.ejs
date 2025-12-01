@@ -1,0 +1,33 @@
+<div
+  class="swiper myHeroSwiper rounded-xl overflow-hidden shadow h-[70vh] relative"
+>
+  <div class="swiper-wrapper">
+    <div class="swiper-slide">
+      <img src="/images/hero1.png" class="w-full h-full object-cover" />
+    </div>
+    <div class="swiper-slide">
+      <img src="/images/hero2.png" class="w-full h-full object-cover" />
+    </div>
+    <div class="swiper-slide">
+      <img src="/images/hero3.png" class="w-full h-full object-cover" />
+    </div>
+  </div>
+
+  <div class="swiper-pagination"></div>
+</div>
+
+<h2 class="text-2xl md:text-3xl font-semibold mt-12 mb-6">Featured Projects</h2>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+  <% projects.forEach(p => { %>
+  <a href="/projects/<%= p.id %>" class="block group">
+    <div class="overflow-hidden rounded-lg shadow">
+      <img
+        src="<%= p.thumbnail %>"
+        class="object-cover w-full h-64 group-hover:scale-105 transition duration-500"
+      />
+    </div>
+    <div class="mt-3 text-lg font-medium"><%= p.title %></div>
+  </a>
+  <% }) %>
+</div>

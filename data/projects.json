@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Contemporary Residence, Delhi",
+    "thumbnail": "/images/project1/pic1.jpg",
+    "images": [
+      "/images/project1/pic1.jpg",
+      "/images/project1/pic2.jpg",
+      "/images/project1/pic3.jpg",
+      "/images/project1/pic4.jpg",
+      "/images/project1/pic5.jpg",
+      "/images/project1/pic6.jpg"
+    ],
+    "description": "Minimalistic and elegant interiors with Indian craft details."
+  },
+  {
+    "id": 2,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project2/pic1.jpg",
+    "images": [
+      "/images/project2/pic1.jpg",
+      "/images/project2/pic2.jpg",
+      "/images/project2/pic3.jpg",
+      "/images/project2/pic4.jpg",
+      "/images/project2/pic5.jpg",
+      "/images/project2/pic6.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  },
+  {
+    "id": 3,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project3/image001.jpg",
+    "images": [
+      "/images/project3/image001.jpg",
+      "/images/project3/image002.jpg",
+      "/images/project3/image003.jpg",
+      "/images/project3/image004.jpg",
+      "/images/project3/image010.jpg",
+      "/images/project3/image011.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  },
+  {
+    "id": 4,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project4/image028.jpg",
+    "images": [
+      "/images/project4/image028.jpg",
+      "/images/project4/image029.jpg",
+      "/images/project4/image030.jpg",
+      "/images/project4/image031.jpg",
+      "/images/project4/image032.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  },
+  {
+    "id": 5,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project5/image023.jpg",
+    "images": [
+      "/images/project5/image023.jpg",
+      "/images/project5/image024.jpg",
+      "/images/project5/image025.jpg",
+      "/images/project5/image026.jpg",
+      "/images/project5/image027.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  },
+  {
+    "id": 6,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project6/image016.jpg",
+    "images": [
+      "/images/project6/image016.jpg",
+      "/images/project6/image017.jpg",
+      "/images/project6/image018.jpg",
+      "/images/project6/image019.jpg",
+      "/images/project6/image020.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  },
+  {
+    "id": 7,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project7/image005.jpg",
+    "images": [
+      "/images/project7/image005.jpg",
+      "/images/project7/image006.jpg",
+      "/images/project7/image007.jpg",
+      "/images/project7/image008.jpg",
+      "/images/project7/image009.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  },
+  {
+    "id": 8,
+    "title": "Office Space for Design Firm",
+    "thumbnail": "/images/project8/image012.jpg",
+    "images": [
+      "/images/project8/image012.jpg",
+      "/images/project8/image013.jpg",
+      "/images/project8/image014.jpg",
+      "/images/project8/image015.jpg",
+      "/images/project8/image021.jpg",
+      "/images/project8/image022.jpg"
+    ],
+    "description": "A clean workspace designed for collaboration."
+  }
+]

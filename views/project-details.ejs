@@ -1,0 +1,38 @@
+<div class="max-w-6xl mx-auto px-4 py-10">
+  <!-- Back Link -->
+  <a href="/projects" class="text-gray-600 hover:text-black text-sm">
+    ← Back to Projects
+  </a>
+
+  <!-- Title -->
+  <h1 class="text-4xl font-light tracking-wide mt-4 mb-4">
+    <%= project.title %>
+  </h1>
+
+  <!-- Description -->
+  <p class="text-lg text-gray-700 mb-10"><%= project.description %></p>
+
+  <!-- HERO IMAGE -->
+  <div class="w-full h-[60vh] overflow-hidden rounded-lg shadow">
+    <img
+      src="<%= project.images[0] %>"
+      class="w-full h-full object-cover"
+      alt="<%= project.title %>"
+    />
+  </div>
+
+  <!-- IMAGE GRID -->
+  <h2 class="text-2xl font-light tracking-wide mt-12 mb-6">Gallery</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <% project.images.forEach(image => { %>
+    <div class="relative overflow-hidden rounded-lg group">
+      <img
+        src="<%= image %>"
+        class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500"
+        alt="<%= project.title %>"
+      />
+    </div>
+    <% }) %>
+  </div>
+</div>
